@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-jose[cryptography]
+sqlalchemy
+psycopg2-binary
+pydantic
+python-multipart
+email-validator
+bcrypt==3.2.2
+passlib[bcrypt]==1.7.4
+pytz
+requests
+celery
+redis
+beautifulsoup4
